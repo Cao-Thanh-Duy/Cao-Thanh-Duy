@@ -49,9 +49,9 @@
   <img src="https://img.shields.io/badge/URP-1e293b?style=for-the-badge"/>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**📖 Overview**
+
+Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of airships. Players gather in a shared hub, pick a character and an airship, then set out together on expeditions to find loot and extract it safely. Back at the hub they sell, buy and upgrade their gear and vehicles before the next run. I'm building it as the founder of GoldenZ Studio, covering gameplay, multiplayer networking, Steam integration and player-data services.
 
 **🎯 What I build**
 
@@ -61,17 +61,6 @@
 - 🧍 **Character selection** with Cinemachine camera transitions
 - ☁️ **Player data** — Authentication, Cloud Save, Economy, Remote Config (UGS)
 - 🎨 **Dark-fantasy world** — stylized airships, lighting, fog, day-night cycle
-
-</td>
-<td width="50%" valign="top">
-
-**📖 Overview**
-
-Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of airships. Players gather in a shared hub, pick a character and an airship, then set out together on expeditions to find loot and extract it safely. Back at the hub they sell, buy and upgrade their gear and vehicles before the next run. I'm building it as the founder of GoldenZ Studio, covering gameplay, multiplayer networking, Steam integration and player-data services.
-
-</td>
-</tr>
-</table>
 
 <br/>
 
@@ -97,9 +86,9 @@ Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of ai
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**📖 Overview**
+
+AGVS is my capstone project at FPT University: a system for training airport ground-vehicle drivers. Trainees learn the structure of real tow tractors, follow operating scenarios and practise scored exercises in a 3D simulator. Instructors and training managers build exercises, run classes and track every trainee's results through a web portal. A desktop launcher signs trainees in and opens the simulator, and a single .NET backend serves all three clients.
 
 **🧩 Four-part system**
 
@@ -109,17 +98,6 @@ Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of ai
 | 🖥️ **Launcher** — sign-in, assigned exercises, auto-update, opens the simulator | Tauri v2, React, TypeScript |
 | 🌐 **Web Portal** — landing page + admin for classes, exercises, results | React, Vite, Tailwind, React Query, R3F |
 | ⚙️ **Backend API** — shared by all three clients | .NET 10, EF Core, PostgreSQL, JWT |
-
-</td>
-<td width="50%" valign="top">
-
-**📖 Overview**
-
-AGVS is my capstone project at FPT University: a system for training airport ground-vehicle drivers. Trainees learn the structure of real tow tractors, follow operating scenarios and practise scored exercises in a 3D simulator. Instructors and training managers build exercises, run classes and track every trainee's results through a web portal. A desktop launcher signs trainees in and opens the simulator, and a single .NET backend serves all three clients.
-
-</td>
-</tr>
-</table>
 
 **✨ Highlights**
 
@@ -152,9 +130,9 @@ AGVS is my capstone project at FPT University: a system for training airport gro
   <img src="https://img.shields.io/badge/Google%20Sign--In-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**📖 Overview**
+
+Lạc Chẩn is a memory card game for one player or 2–6 players online. Each player secretly holds a disease; on a 6×3 board, players take turns flipping cards, remembering what they have seen and matching sets to destroy diseases. Solo mode (*Độc Chẩn*) has ranked leaderboards across three difficulties, while online mode (*Đồng Chẩn*) runs on a Nakama server that owns the game state, so no player can peek at face-down cards.
 
 **🎯 What I build**
 
@@ -164,17 +142,6 @@ AGVS is my capstone project at FPT University: a system for training airport gro
 - 🔁 **Same rules on both sides** — Unity C# rule engine ported one-to-one to the TypeScript server
 - 🏆 **Leaderboards & match history** — written only by the server when a match ends
 - 🔑 **Room codes, matchmaking, reconnect, turn clock**, Google Sign-In
-
-</td>
-<td width="50%" valign="top">
-
-**📖 Overview**
-
-Lạc Chẩn is a memory card game for one player or 2–6 players online. Each player secretly holds a disease; on a 6×3 board, players take turns flipping cards, remembering what they have seen and matching sets to destroy diseases. Solo mode (*Độc Chẩn*) has ranked leaderboards across three difficulties, while online mode (*Đồng Chẩn*) runs on a Nakama server that owns the game state, so no player can peek at face-down cards.
-
-</td>
-</tr>
-</table>
 
 ---
 
