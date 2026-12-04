@@ -98,7 +98,7 @@ flowchart LR
 </table>
 
 <p align="center">
-  🔗 Related public work: <a href="https://github.com/Cao-Thanh-Duy/PurrNet_Steamworks_Template"><b>PurrNet × Steamworks Template</b></a> — the multiplayer base I built for the game
+  🔗 Related public work: <a href="https://github.com/Cao-Thanh-Duy/PurrNet_Steamworks_Template"><b>PurrNet × Steamworks Template</b></a> — Unity 6 template: Steam lobby, friend invites, Rich Presence, P2P sync
 </p>
 
 <br/>
@@ -233,9 +233,9 @@ flowchart TB
 | Project | Description | Stack |
 |---|---|---|
 | [**FPTU Internal Event**](https://github.com/Cao-Thanh-Duy/FE_FPTU_Internal_Event) · [BE](https://github.com/Cao-Thanh-Duy/BE_FPTU_Internal_Event) | Internal event management for FPT University | React · ASP.NET Core |
-| [**ZMusic**](https://github.com/Cao-Thanh-Duy/ZMusic-frontend) · [BE](https://github.com/Cao-Thanh-Duy/ZMusic-backend) | Music streaming web app | React · ASP.NET Core |
-| [**HCM202 Game**](https://github.com/Cao-Thanh-Duy/HCM202_Game) | Educational web game | TypeScript |
-| [**MLN131 Game**](https://github.com/Cao-Thanh-Duy/MLN131_Game) | Educational web game | JavaScript |
+| [**ZMusic**](https://github.com/Cao-Thanh-Duy/ZMusic-frontend) · [BE](https://github.com/Cao-Thanh-Duy/ZMusic-backend) | Music web application | React · ASP.NET Core |
+| [**HCM202 Game**](https://github.com/Cao-Thanh-Duy/HCM202_Game) | Real-time multiplayer quiz game ("red light, green light" style) | TypeScript · Three.js · Colyseus |
+| [**MLN131 Game**](https://github.com/Cao-Thanh-Duy/MLN131_Game) | Classroom quiz game — teams join by QR code on their phones | JavaScript |
 | [**Smart Parking Slot**](https://github.com/Cao-Thanh-Duy/SmartParkingSlot) | Smart parking slot management | Flutter |
 
 ---
