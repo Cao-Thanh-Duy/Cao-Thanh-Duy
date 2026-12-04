@@ -277,11 +277,6 @@ flowchart TB
 
 ---
 
-## 📂 Other Projects
-
-Also built: [FPTU Internal Event](https://github.com/Cao-Thanh-Duy/FE_FPTU_Internal_Event) · [ZMusic](https://github.com/Cao-Thanh-Duy/ZMusic-frontend) · [HCM202 Game](https://github.com/Cao-Thanh-Duy/HCM202_Game) · [MLN131 Game](https://github.com/Cao-Thanh-Duy/MLN131_Game) · [Smart Parking Slot](https://github.com/Cao-Thanh-Duy/SmartParkingSlot)
-
----
 
 ## 📊 GitHub Stats
 
