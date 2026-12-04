@@ -20,28 +20,11 @@
 
 ## 👨‍💻 About Me
 
-```csharp
-public sealed class CaoThanhDuy : Developer
-{
-    public string Education => "Software Engineering @ FPT University, Ho Chi Minh City";
-    public string Studio    => "Founder & Game Developer @ GoldenZ Studio";
-
-    public string[] Building => new[]
-    {
-        "Raiders Of Horizons — co-op fantasy airship expedition game (Unity, Steam)",
-        "AGVS — Airport Ground Vehicle Simulation System (capstone project)",
-        "Lạc Chẩn — online multiplayer memory card game (Unity + Nakama)"
-    };
-
-    public string[] Focus => new[]
-    {
-        "Gameplay & vehicle systems", "Multiplayer architecture",
-        "Backend & game services",    "End-to-end product delivery"
-    };
-
-    public string Goal => "Ship complete products — gameplay, networking, backend, tools and UI/UX.";
-}
-```
+- 🎓 Software Engineering student at **FPT University**, Ho Chi Minh City
+- 🛠️ Founder & Game Developer at **GoldenZ Studio**
+- 🚀 Currently building **Raiders Of Horizons**, **AGVS** and **Lạc Chẩn**
+- 🎯 Focus: gameplay & vehicle systems, multiplayer architecture, backend & game services
+- 💡 Goal: ship complete products, from gameplay and networking to backend, tools and UI/UX
 
 ---
 
