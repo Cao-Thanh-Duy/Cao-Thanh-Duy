@@ -36,7 +36,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Role-Founder%20%26%20Game%20Developer-0ea5e9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-Lead%20Game%20Developer-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Genre-Co--op%20Extraction-8b5cf6?style=flat-square"/>
 </p>
 
@@ -71,6 +71,7 @@ Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of ai
 <p align="center">
   <img src="https://img.shields.io/badge/Capstone-FPT%20University-f97316?style=flat-square"/>
   <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-Lead%20Game%20Developer-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Clients-Unity%20%7C%20Desktop%20%7C%20Web-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Repos-Private-64748b?style=flat-square"/>
 </p>
@@ -116,6 +117,7 @@ AGVS is my capstone project at FPT University: a system for training airport gro
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-Lead%20Game%20Developer-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Players-Solo%20%7C%202--6%20Online-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Genre-Memory%20Card%20Game-8b5cf6?style=flat-square"/>
 </p>
