@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Cao-Thanh-Duy">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Raiders+Of+Horizons+%E2%80%94+a+co-op+airship+expedition+game;Building+AGVS+%E2%80%94+an+airport+ground+vehicle+simulator;Unity+6+%E2%80%A2+C%23+%E2%80%A2+.NET+%E2%80%A2+React+%E2%80%A2+PostgreSQL;Founder+%40+GoldenZ+Studio" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Raiders+Of+Horizons+%E2%80%94+a+co-op+airship+expedition+game;Building+AGVS+%E2%80%94+an+airport+ground+vehicle+simulator;Building+L%E1%BA%A1c+Ch%E1%BA%A9n+%E2%80%94+an+online+memory+card+game;Unity+6+%E2%80%A2+C%23+%E2%80%A2+.NET+%E2%80%A2+React+%E2%80%A2+PostgreSQL;Founder+%40+GoldenZ+Studio" alt="typing"/>
   </a>
 </p>
 
@@ -29,7 +29,8 @@ public sealed class CaoThanhDuy : Developer
     public string[] Building => new[]
     {
         "Raiders Of Horizons — co-op fantasy airship expedition game (Unity, Steam)",
-        "AGVS — Airport Ground Vehicle Simulation System (capstone project)"
+        "AGVS — Airport Ground Vehicle Simulation System (capstone project)",
+        "Lạc Chẩn — online multiplayer memory card game (Unity + Nakama)"
     };
 
     public string[] Focus => new[]
@@ -97,10 +98,6 @@ flowchart LR
 </tr>
 </table>
 
-<p align="center">
-  🔗 Related public work: <a href="https://github.com/Cao-Thanh-Duy/PurrNet_Steamworks_Template"><b>PurrNet × Steamworks Template</b></a> — Unity 6 template: Steam lobby, friend invites, Rich Presence, P2P sync
-</p>
-
 <br/>
 
 <!-- ============================== AGVS ============================== -->
@@ -167,6 +164,58 @@ flowchart TB
 - 🧱 **Clean, tested codebase** — 3-layer backend, OpenAPI-generated types, FluentValidation, unit tests, zero-warning builds, CI
 - 🚢 **Deployed** on an Ubuntu VPS with Docker, reverse proxy and HTTPS
 
+<br/>
+
+<!-- ============================== LAC CHAN ============================== -->
+<h3 align="center">🩺 Lạc Chẩn</h3>
+<p align="center"><i>An online multiplayer memory card game: flip cards, match sets and wipe out hidden diseases before your rivals do.</i></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Players-Solo%20%7C%202--6%20Online-0ea5e9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Genre-Memory%20Card%20Game-8b5cf6?style=flat-square"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nakama-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Sign--In-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎯 What I build**
+
+- 🃏 **Card system** — 6×3 board, three card sets, special effects (Wildcard…), disease-destruction rules
+- 🎮 **Two modes** — *Độc Chẩn* (solo ranked, 3 difficulties) and *Đồng Chẩn* (2–6 players online)
+- 🛡️ **Server-authoritative matches** — each player holds a secret disease, so card faces never leave the server
+- 🔁 **Same rules on both sides** — Unity C# rule engine ported one-to-one to the TypeScript server
+- 🏆 **Leaderboards & match history** — written only by the server when a match ends
+- 🔑 **Room codes, matchmaking, reconnect, turn clock**, Google Sign-In
+
+</td>
+<td width="50%" valign="top">
+
+**🏗️ Architecture**
+
+```mermaid
+flowchart TB
+    C[🎮 Unity client<br/>sends intents, renders events] <-->|realtime socket| N
+    N[⚙️ Nakama server<br/>TypeScript match handler<br/>authoritative rules] --> P[(🐘 PostgreSQL)]
+    N --> LB[🏆 Leaderboards<br/>& match history]
+    G[🔑 Google Sign-In] --> N
+```
+
+</td>
+</tr>
+</table>
+
 ---
 
 ## 🧰 Tech Stack
@@ -230,13 +279,7 @@ flowchart TB
 
 ## 📂 Other Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [**FPTU Internal Event**](https://github.com/Cao-Thanh-Duy/FE_FPTU_Internal_Event) · [BE](https://github.com/Cao-Thanh-Duy/BE_FPTU_Internal_Event) | Internal event management for FPT University | React · ASP.NET Core |
-| [**ZMusic**](https://github.com/Cao-Thanh-Duy/ZMusic-frontend) · [BE](https://github.com/Cao-Thanh-Duy/ZMusic-backend) | Music web application | React · ASP.NET Core |
-| [**HCM202 Game**](https://github.com/Cao-Thanh-Duy/HCM202_Game) | Real-time multiplayer quiz game ("red light, green light" style) | TypeScript · Three.js · Colyseus |
-| [**MLN131 Game**](https://github.com/Cao-Thanh-Duy/MLN131_Game) | Classroom quiz game — teams join by QR code on their phones | JavaScript |
-| [**Smart Parking Slot**](https://github.com/Cao-Thanh-Duy/SmartParkingSlot) | Smart parking slot management | Flutter |
+Also built: [FPTU Internal Event](https://github.com/Cao-Thanh-Duy/FE_FPTU_Internal_Event) · [ZMusic](https://github.com/Cao-Thanh-Duy/ZMusic-frontend) · [HCM202 Game](https://github.com/Cao-Thanh-Duy/HCM202_Game) · [MLN131 Game](https://github.com/Cao-Thanh-Duy/MLN131_Game) · [Smart Parking Slot](https://github.com/Cao-Thanh-Duy/SmartParkingSlot)
 
 ---
 
