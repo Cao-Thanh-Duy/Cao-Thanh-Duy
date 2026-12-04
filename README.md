@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Cao-Thanh-Duy">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+Raiders+Of+Horizons+%E2%80%94+a+co-op+airship+expedition+game;Building+AGVS+%E2%80%94+an+airport+ground+vehicle+simulator;Building+L%E1%BA%A1c+Ch%E1%BA%A9n+%E2%80%94+an+online+memory+card+game;Unity+6+%E2%80%A2+C%23+%E2%80%A2+.NET+%E2%80%A2+React+%E2%80%A2+PostgreSQL;Founder+%40+GoldenZ+Studio" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+Raiders+Of+Horizons+%E2%80%94+a+co-op+airship+game;Building+AGVS+%E2%80%94+an+airport+ground+vehicle+simulator;Building+L%E1%BA%A1c+Ch%E1%BA%A9n+%E2%80%94+an+online+memory+card+game;Unity+6+%E2%80%A2+C%23+%E2%80%A2+.NET+%E2%80%A2+React+%E2%80%A2+PostgreSQL;Founder+%40+GoldenZ+Studio" alt="typing"/>
   </a>
 </p>
 
