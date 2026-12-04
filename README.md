@@ -243,10 +243,6 @@ flowchart TB
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Cao-Thanh-Duy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cao-Thanh-Duy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&langs_count=8" alt="top languages"/>
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Cao-Thanh-Duy&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="streak"/>
 </p>
 
