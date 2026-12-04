@@ -69,9 +69,11 @@ Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of ai
 <p align="center"><i>A training platform for airport ground-vehicle drivers: a 3D Unity simulator, a desktop launcher, a web portal and a shared backend.</i></p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Internship-K%E1%BB%B7%20Nguy%C3%AAn%20S%E1%BB%91-16a34a?style=flat-square"/>
   <img src="https://img.shields.io/badge/Capstone-FPT%20University-f97316?style=flat-square"/>
   <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Role-Lead%20Game%20Developer-0ea5e9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-Team%20Leader%20%26%20Game%20Developer-0ea5e9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Team-12%20%E2%86%92%204%20members-8b5cf6?style=flat-square"/>
   <img src="https://img.shields.io/badge/Clients-Unity%20%7C%20Desktop%20%7C%20Web-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Repos-Private-64748b?style=flat-square"/>
 </p>
@@ -93,7 +95,7 @@ Raiders Of Horizons is a co-op expedition game set in a dark-fantasy world of ai
 
 **📖 Overview**
 
-AGVS is my capstone project at FPT University: a system for training airport ground-vehicle drivers. Trainees learn the structure of real tow tractors, follow operating scenarios and practise scored exercises in a 3D simulator. Instructors and training managers build exercises, run classes and track every trainee's results through a web portal. A desktop launcher signs trainees in and opens the simulator, and a single .NET backend serves all three clients.
+AGVS is a system for training airport ground-vehicle drivers. It started as an internship project at Kỷ Nguyên Số, where I led a 12-member intern team to build the first version, and continues as my FPT University capstone project, where I lead a 4-member team. Trainees learn the structure of real tow tractors, follow operating scenarios and practise scored exercises in a 3D simulator. Instructors and training managers build exercises, run classes and track every trainee's results through a web portal. A desktop launcher signs trainees in and opens the simulator, and a single .NET backend serves all three clients.
 
 **🧩 Four-part system**
 
@@ -116,12 +118,14 @@ AGVS is my capstone project at FPT University: a system for training airport gro
 <br/>
 
 <!-- ============================== LAC CHAN ============================== -->
-<h3 align="center">🩺 Lạc Chẩn</h3>
-<p align="center"><i>An online multiplayer memory card game: flip cards, match sets and wipe out hidden diseases before your rivals do.</i></p>
+<h3 align="center">🩺 Lạc Chẩn — Digital Medical Education Board Game</h3>
+<p align="center"><i>The digital, online multiplayer version of a medical-education board game — a partnership between FPT University and Nơ Xanh Vietnam Social Enterprise.</i></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-In%20Development-f59e0b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Role-Lead%20Game%20Developer-0ea5e9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Partner-FPTU%20%C3%97%20N%C6%A1%20Xanh-16a34a?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Role-Team%20Leader%20%26%20Game%20Developer-0ea5e9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Team-14%20members-8b5cf6?style=flat-square"/>
   <img src="https://img.shields.io/badge/Players-Solo%20%7C%202--6%20Online-0ea5e9?style=flat-square"/>
   <img src="https://img.shields.io/badge/Genre-Memory%20Card%20Game-8b5cf6?style=flat-square"/>
 </p>
@@ -136,9 +140,13 @@ AGVS is my capstone project at FPT University: a system for training airport gro
   <img src="https://img.shields.io/badge/Google%20Sign--In-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 </p>
 
+<p align="center">
+  <a href="https://daihoc.fpt.edu.vn/hcm/truong-dai-hoc-fpt-ky-ket-hop-tac-cung-doanh-nghiep-xa-hoi-no-xanh-kien-tao-phien-ban-digital-cho-du-an-boardgame-giao-duc-y-khoa-lac-chan/"><img src="https://img.shields.io/badge/%F0%9F%93%B0%20Read%20the%20news-FPT%20University-f97316?style=for-the-badge" alt="FPT University news"/></a>
+</p>
+
 **📖 Overview**
 
-Lạc Chẩn is a memory card game for one player or 2–6 players online. Each player secretly holds a disease; on a 6×3 board, players take turns flipping cards, remembering what they have seen and matching sets to destroy diseases. Solo mode (*Độc Chẩn*) has ranked leaderboards across three difficulties, while online mode (*Đồng Chẩn*) runs on a Nakama server that owns the game state, so no player can peek at face-down cards.
+Lạc Chẩn is a medical-education board game by Rolling Wizards Studio. In October 2026 FPT University (AIC Lab & CMD Lab) and Nơ Xanh Vietnam Social Enterprise signed an MOU to build its digital version, and I lead the 14-member student team behind it (5 developers, 4 3D artists, 5 2D artists) while developing the game myself. It is a memory card game for one player or 2–6 players online. Each player secretly holds a disease; on a 6×3 board, players take turns flipping cards, remembering what they have seen and matching sets to destroy diseases. Solo mode (*Độc Chẩn*) has ranked leaderboards across three difficulties, while online mode (*Đồng Chẩn*) runs on a Nakama server that owns the game state, so no player can peek at face-down cards.
 
 **🎯 What I build**
 
